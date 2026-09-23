@@ -3,7 +3,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=pravinboopathi" alt="pravinboopathi" /></a> </p>
 
-- 🔭 I’m currently working on [Divine Infotech](http://divineinfotech.org/)
+
 
 - 🌱 I’m currently learning **Advanced React js**
 
