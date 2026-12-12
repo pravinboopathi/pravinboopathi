@@ -1,21 +1,15 @@
 <h1 align="center">Hi 👋, I'm Pravin B</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<h3 align="center">Software Developer</h3>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=pravinboopathi" alt="pravinboopathi" /></a> </p>
 
 
 
-- 🌱 I’m currently learning **Advanced React js**
-
-- 👨‍💻 All of my projects are available at [https://pravin-boopathi.netlify.app/](https://pravin-boopathi.netlify.app/)
-
-- 💬 Ask me about **Frontend Technologies, Javascript , ReactJs, Html,Css UI/UX, Tailwind Css**
+- 👨‍💻 All of my projects are available at [https://pravin-b.web.app/](https://pravin-b.web.app/)
 
 - 📫 How to reach me **pravinboopathi456@gmail.com**
 
 - 📄 Know about my experiences [https://www.linkedin.com/in/pravinboopathi/](https://www.linkedin.com/in/pravinboopathi/)
-
-- ⚡ Fun fact **I think i am a beginner at programming with knowledge of frontend 😉**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
